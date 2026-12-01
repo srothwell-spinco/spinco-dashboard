@@ -100,7 +100,7 @@ exec_summary = pd.DataFrame(exec_rows, columns=["Metric", "Value"])
 # =============================
 # PAGE 2 — UTILIZATION BUCKETS
 # =============================
-KNOWN_SLOTS = ["06:00","07:00","08:00","09:00","09:30","10:15","11:30",
+KNOWN_SLOTS = ["06:00","07:00","08:00","09:00","09:30","10:15","11:30","12:15",
                "16:45","17:00","17:30","18:35","19:40"]
 
 def bucket_row(r):
@@ -110,7 +110,7 @@ def bucket_row(r):
         return "Morning"
     if r["slot_time"] in ["08:00","09:00","09:30"]:
         return "Midday"
-    if r["slot_time"] in ["10:15","11:30"]:
+    if r["slot_time"] in ["10:15","11:30","12:15"]:
         return "Late Morning"
     return "Evening"
 

@@ -41,7 +41,7 @@ ORDERS_HEATMAP_SCALE = [
 
 DOW_ORDER  = ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"]
 DOW_LABELS = ["Mon","Tue","Wed","Thu","Fri","Sat","Sun"]
-SLOT_ORDER = ["06:00","07:00","08:00","09:00","09:30","10:15","11:30",
+SLOT_ORDER = ["06:00","07:00","08:00","09:00","09:30","10:15","11:30","12:15",
               "16:45","17:00","17:30","18:35","19:40"]
 
 SCHOOL_YEAR_MONTHS = ["09","10","11","12","01","02","03","04"]
